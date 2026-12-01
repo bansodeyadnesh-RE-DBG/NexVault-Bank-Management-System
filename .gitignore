@@ -1,0 +1,23 @@
+# Maven generated files
+target/
+
+# Compiled Java files
+*.class
+*.war
+
+# VS Code and IDE settings
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Windows files
+Thumbs.db
+desktop.ini

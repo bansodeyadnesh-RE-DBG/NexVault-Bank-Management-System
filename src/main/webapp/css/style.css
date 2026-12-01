@@ -1,0 +1,433 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #222;
+    font-size: 500px;
+    line-height: 1.6;
+}
+
+/* =========================
+   NAVBAR - BIGGER BLUE HEADER
+========================= */
+
+.navbar {
+    background: rgba(10, 55, 105, 0.95);
+    color: white;
+
+    /* Increased header height */
+    padding: 28px 60px;
+    min-height: 110px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.15);
+
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 34px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 500px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #62b5ff;
+}
+
+/* =========================
+   HOME PAGE
+========================= */
+
+.hero {
+    min-height: calc(100vh - 110px);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 80px 25px;
+
+    background:
+        linear-gradient(
+            rgba(5, 35, 70, 0.65),
+            rgba(5, 35, 70, 0.65)
+        ),
+        url("../images/bank-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+}
+
+.hero h1 {
+    font-size: 64px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+.hero p {
+    font-size: 24px;
+    margin-bottom: 40px;
+    max-width: 800px;
+    line-height: 1.7;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn {
+    display: inline-block;
+    padding: 20px 40px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #087df1;
+    color: white;
+
+    text-decoration: none;
+    cursor: pointer;
+
+    font-size: 30px;
+    font-weight: bold;
+
+    transition: 0.3s;
+    margin: 15px;
+}
+
+.btn:hover {
+    background: #0564c2;
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* =========================
+   FORMS
+========================= */
+
+.form-container {
+    width: 90%;
+    max-width: 600px;
+
+    margin: 60px auto;
+
+    background: rgba(255, 255, 255, 0.97);
+    padding: 45px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.12);
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+
+    color: #123c69;
+    font-size: 34px;
+}
+
+.form-group {
+    margin-bottom: 24px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+
+    font-size: 19px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 16px;
+
+    border: 1px solid #d0d7df;
+    border-radius: 7px;
+
+    font-size: 18px;
+    outline: none;
+
+    transition: 0.2s;
+}
+
+.form-group input:focus {
+    border-color: #087df1;
+    box-shadow: 0 0 0 3px rgba(8, 125, 241, 0.12);
+}
+
+.form-container .btn {
+    width: 100%;
+    margin: 5px 0 0 0;
+}
+
+/* =========================
+   GENERAL CONTAINER
+========================= */
+
+.container {
+    width: 90%;
+    max-width: 1250px;
+    margin: 50px auto;
+}
+
+.container > h1 {
+    color: #123c69;
+    margin-bottom: 15px;
+    font-size: 38px;
+}
+
+/* =========================
+   DASHBOARD
+========================= */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.hero {
+    min-height: calc(100vh - 110px);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 80px 25px;
+
+    background:
+        linear-gradient(
+            rgba(5, 35, 70, 0.65),
+            rgba(5, 35, 70, 0.65)
+        ),
+        url("../images/bank-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+}
+
+.hero h1 {
+    font-size: 64px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+.hero p {
+    font-size: 24px;
+    margin-bottom: 40px;
+    max-width: 800px;
+    line-height: 1.7;
+}
+
+.card {
+    background: white;
+    padding: 32px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.card h3 {
+    color: #123c69;
+    margin-bottom: 15px;
+    font-size: 25px;
+}
+
+.card p {
+    color: #555;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.balance {
+    font-size: 36px;
+    font-weight: bold;
+    color: #087df1 !important;
+}
+
+/* =========================
+   SUCCESS / ERROR
+========================= */
+
+.success {
+    background: #dff5e5;
+    color: #176b32;
+
+    padding: 16px;
+    border-radius: 7px;
+    margin-bottom: 20px;
+
+    font-size: 18px;
+    border-left: 4px solid #28a745;
+}
+
+.error {
+    background: #fde3e5;
+    color: #9b1c28;
+
+    padding: 16px;
+    border-radius: 7px;
+    margin-bottom: 20px;
+
+    font-size: 18px;
+    border-left: 4px solid #dc3545;
+}
+
+/* =========================
+   TRANSACTION TABLE
+========================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+
+    background: white;
+    margin-top: 30px;
+
+    border-radius: 10px;
+    overflow: hidden;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+th {
+    background: #123c69;
+    color: white;
+
+    padding: 20px;
+    text-align: left;
+    font-size: 18px;
+}
+
+td {
+    padding: 18px;
+    border-bottom: 1px solid #eee;
+    font-size: 17px;
+}
+
+tr:hover td {
+    background: #f5f9ff;
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 800px) {
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        padding: 22px 20px;
+        min-height: 100px;
+
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 30px;
+    }
+
+    .navbar a {
+        margin-left: 10px;
+        margin-right: 10px;
+        font-size: 18px;
+    }
+
+    .hero {
+        min-height: calc(100vh - 100px);
+    }
+
+    .hero h1 {
+        font-size: 46px;
+    }
+
+    .hero p {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .navbar a {
+        font-size: 15px;
+        margin: 5px;
+    }
+
+    .logo {
+        font-size: 27px;
+    }
+
+    .form-container {
+        padding: 25px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    .btn {
+        padding: 13px 24px;
+        font-size: 17px;
+    }
+
+    .container > h1 {
+        font-size: 30px;
+    }
+
+    th, td {
+        padding: 12px 8px;
+        font-size: 14px;
+    }
+}
